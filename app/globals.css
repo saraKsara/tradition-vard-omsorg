@@ -578,3 +578,10 @@ a:focus-visible, summary:focus-visible { outline: 2px solid currentColor; outlin
 .johanna-contact a, .johanna-permit a { text-decoration: underline; text-underline-offset: 4px; }
 .johanna-permit { border-top: 1px solid var(--line); padding-top: 22px; margin-top: 28px; font-size: 14px; }
 @media (max-width: 700px) { .johanna-section { grid-template-columns: 1fr; gap: 32px; } .johanna-portrait { max-width: 360px; } }
+
+/* Align service card content across desktop columns. */
+@media (min-width: 981px) {
+  .service-grid { grid-template-rows: auto 1fr auto auto; }
+  .service-grid > .service-card { display: grid; grid-row: span 4; grid-template-rows: subgrid; row-gap: 0; }
+  .service-grid > .service-card ul { margin-top: 0; }
+}
