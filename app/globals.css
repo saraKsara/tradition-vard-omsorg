@@ -587,10 +587,10 @@ a:focus-visible, summary:focus-visible { outline: 2px solid currentColor; outlin
 }
 
 /* Light, warm service section with soft sage cards. */
-.services { background: var(--paper); color: var(--ink); }
-.services .eyebrow::before { background: currentColor; }
-.services .section-heading > p:last-child { color: #435448; }
-.services .service-grid { background: #c4cbbd; border: 1px solid #c4cbbd; }
+.services { background: var(--forest-deep); color: #fff; }
+.services .eyebrow::before { background: rgba(255,255,255,.75); }
+.services .section-heading > p:last-child { color: rgba(255,255,255,.68); }
+.services .service-grid { background: var(--forest-deep); border: 0; }
 .services .service-card { background: #e4e9df; color: var(--ink); }
 .services .service-card:hover { background: #d7dfd1; color: var(--ink); }
 .services .service-card:hover > p { color: #2b4036; }
