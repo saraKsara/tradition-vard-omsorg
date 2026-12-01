@@ -63,11 +63,9 @@ export default function PrivateHomeCarePage() {
       <section className="rut-section section">
         <div>
           <p className="eyebrow light">Med möjlighet till RUT-avdrag</p>
-          <h2>En tydlig kostnad.<br /><em>En flexibel lösning.</em></h2>
+          <h2>Personlig omsorg.<br /><em>På dina villkor.</em></h2>
           <p>
-            För arbete som uppfyller Skatteverkets villkor är priset cirka
-            300 kr per timme efter preliminärt RUT-avdrag.
-            Kalkylatorns grundpris är 599 kr per timme före avdrag.
+            För godkända tjänster kan du använda ditt eget RUT-avdrag. Dina vuxna barn kan också använda sitt RUT-avdrag för omsorg i ditt hem, enligt Skatteverkets villkor.
           </p>
           <p className="rut-caution">
             RUT gäller inte automatiskt för alla insatser. Hälso- och sjukvård
@@ -76,22 +74,18 @@ export default function PrivateHomeCarePage() {
           </p>
           <a className="text-link light-link" href="https://www4.skatteverket.se/rattsligvagledning/edition/2026.8/2944.html" target="_blank" rel="noreferrer">Läs Skatteverkets villkor</a>
         </div>
-        <aside className="price-card">
-          <span>Privat hemtjänst</span>
-          <strong>cirka 300 kr<small>/timme med preliminärt RUT*</small></strong>
-          <p>* Förutsätter att tjänsten och kunden uppfyller Skatteverkets villkor. 599 kr/timme före avdrag i kalkylatorn.</p>
-        </aside>
+        <aside className="price-card"><span>Privat omsorg</span><strong>Personlig offert</strong><p>Vi utformar ett individuellt upplägg efter dina önskemål.</p><a className="text-link" href="/intresseanmalan">Begär en personlig offert</a></aside>
       </section>
 
-      <section className="booking-note section"><p>Priserna är vägledande. Inför bokning går vi igenom pris, eventuell moms och tillägg, tider och villkor för just ditt upplägg. <a href="/priser-och-bokning">Läs om priser och bokning</a>.</p></section>
+      <section className="booking-note section"><p>Inför bokning får du en individuell offert med omfattning, tider och villkor. <a href="/priser-och-bokning">Läs om offert och bokning</a>.</p></section>
 
       <section className="private-calculator section">
         <div>
-          <p className="eyebrow">Räkna i lugn och ro</p>
-          <h2>Vad skulle din omsorg kosta?</h2>
-          <p>Välj antal timmar och fyll i ditt RUT-utrymme för att få en vägledande månadskostnad. Uppgifterna stannar i din webbläsare.</p>
+          <p className="eyebrow">Personlig planering</p>
+          <h2>Vilket stöd passar dig?</h2>
+          <p>Utforska våra omsorgsinsatser och kontakta oss för ett personligt upplägg.</p>
         </div>
-        <a className="button dark-button" href="/behovskalkylator">Öppna behovskalkylatorn</a>
+        <a className="button dark-button" href="/behovskalkylator">Öppna behovsguiden</a>
       </section>
 
       <section className="service-cta">
