@@ -57,8 +57,8 @@ const faqs = [
     answer: "Nej. Den omsorg vi erbjuder här är privatfinansierad och bokas direkt hos oss. Du behöver inget kommunalt biståndsbeslut. IVO-tillstånd och kommunens godkännande av utförare är två olika saker.",
   },
   {
-    question: "Vad kostar hjälpen och vilka tider kan jag boka?",
-    answer: <>Privat hemtjänst beräknas till cirka 300 kr per timme efter preliminärt RUT. Pris, omfattning och möjliga tider går vi igenom inför bokning. <a href="/priser-och-bokning">Läs om priser, RUT och bokning</a>.</>,
+    question: "Hur får jag en personlig offert?",
+    answer: <>Vi utformar omsorgen individuellt och lämnar en personlig offert efter ett förutsättningslöst samtal. Du kan använda eget RUT-avdrag för godkända tjänster, eller låta dina vuxna barn använda sitt RUT-avdrag för omsorg i ditt hem enligt Skatteverkets villkor. <a href="/priser-och-bokning">Läs om offert, RUT och bokning</a>.</>,
   },
   {
     question: "Hur lämnar jag synpunkter eller klagomål?",
@@ -93,7 +93,7 @@ export default function Home() {
 
       <aside className="interest-strip" aria-label="Intresseanmälan">
         <a href="/intresseanmalan">
-          <span>Anmäl intresse för vår omsorg redan idag!</span>
+          <span>Boka ett personligt samtal</span>
         </a>
       </aside>
 
@@ -112,7 +112,7 @@ export default function Home() {
           </p>
           <div className="hero-actions">
             <a className="button button-light" href="tel:+46852512942">Ring 08-525 129 42</a>
-            <a className="button button-light" href="/intresseanmalan">Skriv meddelande</a>
+            <a className="button button-light" href="/intresseanmalan">Begär en personlig offert</a>
           </div>
         </div>
         <a className="scroll-cue" href="#erbjudande" aria-label="Fortsätt till vårt erbjudande">
@@ -143,19 +143,17 @@ export default function Home() {
 
       <section className="calculator-teaser section">
         <div className="calculator-teaser-copy">
-          <p className="eyebrow light">Behovskalkylator</p>
-          <h2>Räkna på privat omsorg<br /><em>i lugn och ro.</em></h2>
+          <p className="eyebrow light">Behovsguide</p>
+          <h2>Omsorg utformad<br /><em>efter ditt liv.</em></h2>
           <p>
-            Välj tjänster och timmar per vecka för att få en vägledande
-            månadskostnad. Du kan också se hur ditt RUT-utrymme påverkar
-            kalkylen – inga uppgifter sparas.
+            Utforska vilket stöd som passar dig eller en närstående. Vi utformar sedan ett personligt upplägg med största diskretion och lämnar en individuell offert.
           </p>
-          <a className="button button-light" href="/behovskalkylator">Gå till Kalkylatorn</a>
+          <a className="button button-light" href="/behovskalkylator">Utforska behovsguiden</a>
         </div>
         <div className="calculator-teaser-facts">
-          <div><strong>Direkt</strong><span>resultat</span></div>
-          <div><strong>Lokalt</strong><span>i din webbläsare</span></div>
-          <div><strong>Privat</strong><span>inga uppgifter sparas</span></div>
+          <div><strong>Personligt</strong><span>utformat stöd</span></div>
+          <div><strong>Diskret</strong><span>personlig kontakt</span></div>
+          <div><strong>Tryggt</strong><span>noggrant utvalt team</span></div>
         </div>
       </section>
 
