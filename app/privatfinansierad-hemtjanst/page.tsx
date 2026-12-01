@@ -67,7 +67,7 @@ export default function PrivateHomeCarePage() {
           <p>
             För godkända tjänster kan du använda ditt eget RUT-avdrag. Dina vuxna barn kan också använda sitt RUT-avdrag för omsorg i ditt hem, enligt Skatteverkets villkor.
           </p>
-          <p className="rut-caution">
+          <p><a className="text-link light-link" href="/rut-avdrag-hemtjanst">Läs mer om RUT för dig och dina föräldrar</a></p><p className="rut-caution">
             RUT gäller inte automatiskt för alla insatser. Hälso- och sjukvård
             utförd av legitimerad personal, resekostnader och fristående
             ledsagning till kulturaktiviteter omfattas exempelvis inte.
