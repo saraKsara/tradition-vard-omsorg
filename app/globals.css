@@ -585,3 +585,12 @@ a:focus-visible, summary:focus-visible { outline: 2px solid currentColor; outlin
   .service-grid > .service-card { display: grid; grid-row: span 4; grid-template-rows: subgrid; row-gap: 0; }
   .service-grid > .service-card ul { margin-top: 0; }
 }
+
+/* Light, warm service section with soft sage cards. */
+.services { background: var(--paper); color: var(--ink); }
+.services .eyebrow::before { background: currentColor; }
+.services .section-heading > p:last-child { color: #435448; }
+.services .service-grid { background: #c4cbbd; border: 1px solid #c4cbbd; }
+.services .service-card { background: #e4e9df; color: var(--ink); }
+.services .service-card:hover { background: #d7dfd1; color: var(--ink); }
+.services .service-card:hover > p { color: #2b4036; }
