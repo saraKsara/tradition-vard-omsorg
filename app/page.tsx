@@ -91,7 +91,7 @@ export default function Home() {
             bakgrundskontroll och arbetar med värme, professionalism och största
             respekt för din integritet.
           </p>
-          <a className="text-link" href="#om-oss">Vår syn på omsorg</a>
+          <a className="text-link" href="/var-historia">Vår syn på omsorg</a>
         </div>
       </section>
 
@@ -192,43 +192,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="founder section" id="om-oss">
-        <div className="founder-collage" aria-label="Sara Krantz, Tradition och Stockholm">
-          <figure className="collage-logo-hero">
-            <img src="/images/tradition-logo-crop.png" alt="Tradition vård och omsorg, etablerat 2026" />
-          </figure>
-          <figure className="collage-stockholm-tall">
-            <img src="/images/stockholm-waterfront.webp" alt="Stockholms historiska siluett vid vattnet" />
-          </figure>
-          <figure className="collage-founder-small">
-            <img src="/images/sara-krantz-greige.webp" alt="Sara Krantz, grundare av Tradition vård och omsorg" />
-          </figure>
-          <figure className="collage-dose">
-            <img src="/images/dosett.webp" alt="Dosett och rollator i en omsorgssituation i hemmet" />
-          </figure>
-          <figure className="collage-stockholm-wide">
-            <img src="/images/stockholm-city-hall.webp" alt="Stockholms stadshus i kvällsljus" />
-          </figure>
-        </div>
-        <div className="founder-copy">
-          <p className="eyebrow">Därför startade vi Tradition</p>
-          <h2>“Det var de små sakerna som gjorde den stora skillnaden.”</h2>
-          <p>
-            När min egen mamma behövde omsorg i hemmet förstod jag värdet av
-            ett gemensamt språk och av att någon såg hela hennes historia –
-            leverpastejen på smörgåsen, musiken från en svunnen tid och samtalen
-            om det som varit.
-          </p>
-          <p>
-            Där föddes Tradition: ur viljan att ge fler familjer samma trygghet
-            och äldre en omsorg där personlighet, värdighet och valfrihet får ta plats.
-          </p>
-          <div className="signature">
-            <strong>Sara Krantz</strong>
-            <span>Grundare, Tradition vård & omsorg</span>
-          </div>
-        </div>
-      </section>
+      
 
       <section className="johanna-section section" id="mot-johanna" aria-labelledby="johanna-heading">
         <img className="johanna-portrait" src="/images/johanna-bondesson.webp" alt="Johanna Bondesson, verksamhetschef och föreståndare" width="1122" height="1402" loading="lazy" />
