@@ -176,18 +176,6 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="process section">
-        <div className="section-heading compact">
-          <p className="eyebrow">Så kommer du igång</p>
-          <h2>En trygg början.</h2>
-        </div>
-        <div className="steps">
-          <article><span>01</span><h3>Första samtalet</h3><p>Vi lyssnar på din situation, svarar på frågor och hjälper dig att se vilken lösning som passar.</p></article>
-          <article><span>02</span><h3>Personlig plan</h3><p>Tillsammans planerar vi stödet utifrån behov, vanor, önskemål och praktiska förutsättningar.</p></article>
-          <article><span>03</span><h3>Rätt person</h3><p>Du får en fast kontakt och ett litet team som är noga utvalt för just dig.</p></article>
-        </div>
-      </section>
-
       <section className="faq section" id="fragor">
         <div className="faq-heading">
           <p className="eyebrow">Bra att veta</p>
