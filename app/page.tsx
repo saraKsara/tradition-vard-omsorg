@@ -211,7 +211,7 @@ export default function Home() {
       <section className="promise">
         <div className="promise-copy">
           <p className="eyebrow light">Vårt löfte</p>
-          <blockquote>“Med mjuk hand. I varje möte.”</blockquote>
+          <blockquote>“Trygghet i det välbekanta.”</blockquote>
           <p>
             Vi matchar medarbetare och kund med omsorg – utifrån språk,
             personlighet, livshistoria och personliga önskemål.
