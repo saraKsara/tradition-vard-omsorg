@@ -8,7 +8,7 @@ export function SiteHeader() {
 
       <nav className="desktop-nav" aria-label="Huvudmeny">
         <a href="/#erbjudande">Vårt erbjudande</a>
-        <a href="/behovskalkylator">Behovskalkylator</a>
+        <a href="/behovskalkylator">Behovsguide</a>
         <details className="about-menu">
           <summary>Om oss</summary>
           <div className="about-submenu">
@@ -25,7 +25,7 @@ export function SiteHeader() {
         <summary aria-label="Öppna meny"><span />Meny</summary>
         <nav aria-label="Mobilmeny">
           <a href="/#erbjudande">Vårt erbjudande</a>
-          <a href="/behovskalkylator">Behovskalkylator</a>
+          <a href="/behovskalkylator">Behovsguide</a>
           <a href="/#om-oss">Om oss</a>
           <div className="mobile-about-submenu" aria-label="Under Om oss">
             <a href="/#mot-johanna">Möt Johanna</a>
