@@ -15,7 +15,7 @@ export function SiteFooter({ topHref = "#top" }: { topHref?: string }) {
       </div>
       <div className="footer-bottom">
         <div className="footer-company"><span>© 2026 Tradition vård &amp; omsorg AB</span><span>Org.nr 559538-4040</span></div>
-        <nav className="footer-links" aria-label="Företagsinformation"><a href="/trygghet-och-tillstand">Trygghet &amp; tillstånd</a><a href="/priser-och-bokning">Priser &amp; bokning</a><a href="/synpunkter">Synpunkter &amp; klagomål</a><a href="/integritet">Integritetspolicy</a></nav>
+        <nav className="footer-links" aria-label="Företagsinformation"><a href="/trygghet-och-tillstand">Trygghet &amp; tillstånd</a><a href="/priser-och-bokning">Offert &amp; bokning</a><a href="/synpunkter">Synpunkter &amp; klagomål</a><a href="/integritet">Integritetspolicy</a></nav>
         <a href={topHref}>Till toppen</a>
       </div>
     </footer>
