@@ -12,7 +12,7 @@ export function SiteHeader() {
         <details className="about-menu">
           <summary>Om oss</summary>
           <div className="about-submenu">
-            <a href="/#om-oss">Om Tradition</a>
+            <a href="/var-historia">Vår historia</a>
             <a href="/#mot-johanna">Möt Johanna</a>
             <a href="/trygghet-och-tillstand">Trygghet &amp; tillstånd</a>
           </div>
@@ -26,8 +26,9 @@ export function SiteHeader() {
         <nav aria-label="Mobilmeny">
           <a href="/#erbjudande">Vårt erbjudande</a>
           <a href="/behovskalkylator">Behovsguide</a>
-          <a href="/#om-oss">Om oss</a>
+          <a href="/var-historia">Om oss</a>
           <div className="mobile-about-submenu" aria-label="Under Om oss">
+            <a href="/var-historia">Vår historia</a>
             <a href="/#mot-johanna">Möt Johanna</a>
             <a href="/trygghet-och-tillstand">Trygghet &amp; tillstånd</a>
           </div>
