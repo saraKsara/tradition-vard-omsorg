@@ -11,6 +11,7 @@ function isEmail(value: string) {
 }
 
 export async function POST(request: Request) {
+  console.info("Interest form API reached");
   let body: Record<string, unknown>;
 
   try {
@@ -31,8 +32,12 @@ export async function POST(request: Request) {
   }
 
   const apiKey = process.env.RESEND_API_KEY;
-  if (!apiKey) return Response.json({ ok: false }, { status: 503 });
+  if (!apiKey) {
+    console.error("Interest form: RESEND_API_KEY missing");
+    return Response.json({ ok: false }, { status: 503 });
+  }
 
+  try {
   const resendResponse = await fetch("https://api.resend.com/emails", {
     method: "POST",
     headers: {
@@ -87,5 +92,10 @@ export async function POST(request: Request) {
     console.error("Resend auto-reply failed", autoReplyResponse.status);
   }
 
+  console.info("Interest form: submission accepted");
   return Response.json({ ok: true });
+  } catch {
+    console.error("Interest form: email request failed unexpectedly");
+    return Response.json({ ok: false }, { status: 502 });
+  }
 }
